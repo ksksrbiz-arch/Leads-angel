@@ -1,0 +1,27 @@
+Subject: Materials — {{company_name}} one-pager + next step
+
+Hi {{first_name}},
+
+Thank you for your interest in {{company_name}}! Attached below are the materials I mentioned:
+
+📄 One-Pager: {{one_pager_url}}
+
+Quick highlights:
+• Raise: {{raise_amount}} for {{equity_offered}} (silent / LP-style)
+• Business: AI + drone automation (Oregon ag) + UnifyOne SaaS
+• Use of funds: drone operations setup, platform engineering, working capital
+• Exit path: acquisition or revenue-share buyback (3–5 year horizon)
+
+Next step: I'd love to schedule a 30-minute call to walk through the details and answer any questions. Feel free to grab a time that works for you:
+
+{{calendar_url}}
+
+If you'd like the full deck or have questions beforehand, just reply here.
+
+Best,
+{{founder_name}}
+{{company_name}}
+{{email}}
+
+---
+This communication is intended solely for accredited investors as defined under Rule 501 of Regulation D. This is not an offer to sell or a solicitation of an offer to buy any security. Any offering will be conducted only pursuant to a private placement memorandum or subscription agreement and only to verified accredited investors.
