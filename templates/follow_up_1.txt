@@ -1,0 +1,23 @@
+Subject: Following up — {{company_name}} passive equity opportunity
+
+Hi {{first_name}},
+
+I wanted to follow up briefly on my note from last week about the silent equity opportunity at {{company_name}}.
+
+Quick context recap:
+• Raise: {{raise_amount}} | {{equity_offered}}
+• What we're building: AI + drone automation for precision ag (Oregon) + UnifyOne SaaS
+• Traction: early LOIs, live beta, recurring-revenue path confirmed
+
+If the timing isn't right or this isn't the right fit, no worries at all — just let me know and I'll keep you off future lists.
+
+If there's any interest, I'm happy to send a two-page overview or jump on a quick call.
+
+{{calendar_url}}
+
+Best,
+{{founder_name}}
+{{email}}
+
+---
+This message is intended solely for accredited investors. Not an offer to sell or solicitation to buy any security.
