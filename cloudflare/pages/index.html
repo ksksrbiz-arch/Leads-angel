@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leads Angel — Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext y='20' font-size='20'%3E%F0%9F%93%88%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">📈 Leads Angel</div>
+      <nav id="nav">
+        <a href="#/dashboard" data-view="dashboard">Dashboard</a>
+        <a href="#/leads" data-view="leads">Leads</a>
+        <a href="#/add" data-view="add">Add Lead</a>
+        <a href="#/draft" data-view="draft">Draft</a>
+        <a href="#/followups" data-view="followups">Follow-ups</a>
+        <a href="#/compliance" data-view="compliance">Compliance</a>
+      </nav>
+      <div class="auth">
+        <span id="apiStatus" class="badge">disconnected</span>
+        <button id="configBtn" type="button">⚙ API</button>
+      </div>
+    </header>
+
+    <main id="app">
+      <section id="config-section" hidden>
+        <h2>API connection</h2>
+        <label>
+          API base URL
+          <input id="apiBase" type="url" placeholder="https://leads-angel-api.<your-subdomain>.workers.dev" />
+        </label>
+        <label>
+          Bearer token
+          <input id="apiToken" type="password" placeholder="paste your DASHBOARD_BEARER_TOKEN" />
+        </label>
+        <p class="hint">
+          Stored locally in your browser only (localStorage). Cleared with the
+          "Forget" button. Configure the matching secret on the Worker with
+          <code>wrangler secret put DASHBOARD_BEARER_TOKEN</code>.
+        </p>
+        <div class="row">
+          <button id="saveConfig" type="button" class="primary">Save & connect</button>
+          <button id="clearConfig" type="button">Forget</button>
+        </div>
+      </section>
+
+      <section id="view" aria-live="polite"></section>
+    </main>
+
+    <footer class="footer">
+      <small>
+        ⚠ Compliance: all outreach drafts require human review before sending.
+        This dashboard never auto-sends messages.
+      </small>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

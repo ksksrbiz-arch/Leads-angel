@@ -47,3 +47,9 @@ secrets.json
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Node / Cloudflare
+node_modules/
+.wrangler/
+dist/
+*.tsbuildinfo

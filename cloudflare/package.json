@@ -21,8 +21,8 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240725.0",
     "typescript": "^5.5.4",
-    "vitest": "^2.1.9",
-    "wrangler": "^3.114.17"
+    "vitest": "^3.2.0",
+    "wrangler": "^4.86.0"
   },
   "dependencies": {
     "hono": "^4.12.4"

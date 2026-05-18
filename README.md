@@ -151,6 +151,15 @@ Open `http://localhost:8501` to access:
 - 📅 **Follow-up Queue** — prioritised action list
 - ⚖️ **Compliance** — audit log viewer + regulation reference
 
+### 5. Cloudflare deployment (browser dashboard + automation)
+
+For a fully hosted, browser-accessible dashboard with automated scheduled
+Workers (researcher / qualifier / followup / compliance), see
+[`cloudflare/README.md`](cloudflare/README.md). It deploys a static SPA to
+Cloudflare Pages, a Hono-based API Worker, and four cron Workers backed by
+D1 — all via `npm run deploy:all` or a GitHub Actions push-to-deploy
+workflow.
+
 ---
 
 ## Scoring Criteria (1–10)
