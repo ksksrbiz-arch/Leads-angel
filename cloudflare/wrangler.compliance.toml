@@ -1,0 +1,15 @@
+name = "leads-angel-compliance"
+main = "workers/compliance-rotate.ts"
+compatibility_date = "2024-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "leads-angel-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Daily at 06:00 UTC — emit daily audit summary into audit_log.
+[triggers]
+crons = ["0 6 * * *"]
+
+[observability]
+enabled = true

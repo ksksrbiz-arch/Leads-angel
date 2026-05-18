@@ -1,0 +1,22 @@
+Subject: Quick intro — passive equity opportunity in AI + ag-automation (PNW)
+
+Hi {{first_name}},
+
+I came across your background{{source}} and wanted to reach out directly.
+
+I'm {{founder_name}}, founder of {{company_name}} — we're building a vertically integrated AI + drone automation layer for precision agriculture in Oregon's Willamette Valley, with an adjacent SaaS platform (UnifyOne) serving rural and commercial operators.
+
+We have early traction — first LOIs in place, a live beta, and a clear path to recurring revenue — and we're raising a small, purposeful round: {{raise_amount}} for {{equity_offered}} (silent / limited-partner style). No board seat, no operational involvement required.
+
+I've kept this to a very short list of people with relevant experience and values. If this is even mildly interesting, I'd be happy to send over our two-page overview.
+
+Would a 15-minute call make sense?
+
+Best,
+{{founder_name}}
+{{company_name}}
+{{email}}
+{{calendar_url}}
+
+---
+This message is intended solely for accredited investors as defined under Rule 501 of Regulation D. This is not an offer to sell or solicitation to buy any security. Any offering will be conducted only pursuant to a private placement memorandum.

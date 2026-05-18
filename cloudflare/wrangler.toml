@@ -1,0 +1,21 @@
+name = "leads-angel-api"
+main = "api/index.ts"
+compatibility_date = "2024-09-01"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 database binding. Create it once with:
+#   wrangler d1 create leads-angel-db
+# then copy the returned database_id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "leads-angel-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# Public deploy info. Override via `wrangler secret put` for sensitive values.
+APP_NAME = "Leads Angel"
+# Set via:  wrangler secret put DASHBOARD_BEARER_TOKEN
+# DASHBOARD_BEARER_TOKEN is read at runtime; do NOT commit it here.
+
+[observability]
+enabled = true
